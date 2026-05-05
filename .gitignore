@@ -1,0 +1,21 @@
+# Secrets
+.env
+
+# ChromaDB (lokale Vektordatenbank – wird nicht commited, jeder baut seine eigene)
+chroma_db/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+Retrieval-Augmented Generation (RAG) is an AI pattern that combines a retrieval system with a language model.
+Instead of relying on training data alone, RAG fetches relevant documents at query time and uses them as context.
+This reduces hallucinations because the model is grounded in real, provided information.
+ChromaDB is a local vector database that stores embeddings on disk without needing a server or Docker.
+Ollama allows running large language models locally without any API keys or internet connection.
+FastAPI is a modern Python web framework that automatically generates API documentation from type hints.
